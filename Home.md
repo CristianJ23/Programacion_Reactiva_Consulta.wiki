@@ -13,12 +13,63 @@ El Manifiesto Reactivo es una declaración que define los principios fundamental
 Los sistemas construidos como sistemas reactivos son más flexibles, débilmente acoplados y escalables. Esto los hace más fáciles de desarrollar y susceptibles de cambio. Son mucho más tolerantes con el fracaso y, cuando este ocurre, lo afrontan con elegancia en lugar de desastre.
 
 El manifiesto reactivo establece que un sistema reactivo es: 
+
 Responsivo:el sistema responde de manera oportuna si es posible.
 Los sistemas responsivos se centran en proporcionar tiempos de respuesta rápidos y consistentes, estableciendo límites superiores confiables para brindar una calidad de servicio constante.
-
 Ademas la capacidad de respuesta significa que los problemas pueden detectarse rápidamente y abordarse de manera efectiva.
 
+Resilientes: El sistema permanece responsivo frente a fallos. Esto es aplicable no sólo a sistemas de alta disponibilidad o de misión crítica, cualquier sistema que no sea resiliente dejará de ser responsivo después de un fallo. La resiliencia es alcanzada con replicación, contención, aislamiento y delegación. Los fallos son manejados dentro de cada componente, aislando cada componente de los demás, y asegurando así que cualquier parte del sistema pueda fallar y recuperarse sin comprometer el sistema como un todo.
+
+Elásticos: Un sistema elástico tiene la capacidad de manejar aumentos o disminuciones en la carga de trabajo de manera eficiente y automática, incrementando o reduciendo los recursos asignados para servir dichas peticiones. No tienen puntos de contencion o cuellos de botella centralizados que congestionen o limiten el rendimiento del sistemea, resultando en la capacidad de dividir o replicar componentes y distribuir las peticiones entre ellos.
+
+Orientados a mensajes:En lugar de tener una interacción directa y acoplada entre los componentes, estos se comunican a través de la transmisión de mensajes, esto asegura bajo acoplamiento, aislamiento y transparencia de ubicación. Estas fronteras también proporcionan los medios para delegar fallos como mensajes. El uso del intercambio de mensajes explícito posibilita la gestión de la carga, la elasticidad, y el control de flujo, gracias al modelado y monitorización de las colas de mensajes en el sistema y la aplicación de backpressure cuando sea necesario. La comunicación no bloqueante implica que los componentes pueden enviar y recibir mensajes sin necesidad de esperar de forma activa a que se complete la operación. En otras palabras, un componente puede continuar realizando otras tareas mientras espera una respuesta o un mensaje.
+
 ## Patron observer
+El patrón Observer es un patrón de diseño de software que se utiliza comúnmente en el contexto de la programación reactiva en el que hay dos tipos de objetos: observadores y sujetos observables. Un observador es un objeto que observa los cambios de uno o más sujetos; un sujeto es un objeto que mantiene una lista de sus observadores.
+
+Este patrón se centra en la definición de una relación de uno a muchos entre objetos, de modo que cuando un objeto cambia de estado, todos sus dependientes (observadores) son notificados y actualizados automáticamente.
+
+Otro actor importante en el patron observer son los flujos de datos que se van modificando cada cierto tiempo, y que puede tener interés observar en tiempo real.
+
+En una base de datos o un servidor, cada vez que se modifica cierto valor
+
+En un sensor, cada vez que el valor del sensor cambia
+
+En la localización, cada vez que el usuario se mueve y el punto de localización cambia
+
+## Ventajas y desventajas
+* Ventajas:
+
+- La programación reactiva está diseñada para trabajar eficientemente con operaciones asíncronas, permitiendo que el código responda de manera rápida y eficiente a eventos y operaciones que pueden ocurrir en cualquier momento.
+
+- La programación reactiva aprovecha los recursos de forma eficiente y puede escalar fácilmente para manejar un gran número de solicitudes.
+
+-  La programación reactiva se diseña para asegurar que los sistemas estén disponibles durante los períodos de alta demanda.
+
+- La programación reactiva se diseña para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación.
+
+- En aplicaciones con interfaces de usuario interactivas, la programación reactiva puede mejorar la responsividad y la fluidez de la interfaz de usuario, permitiendo actualizaciones en tiempo real y eventos asincrónicos.
+
+- La programación reactiva proporciona abstracciones que facilitan la programación concurrente sin la necesidad de gestionar manualmente la concurrencia.
+
+* Desventajas
+
+-  La programación reactiva puede ser más complicada que otras formas de programación. Esto significa que los desarrolladores deben tener una comprensión más profunda de la programación para poder utilizarla de forma eficaz.
+
+- Debido a la mayor complejidad de la programación reactiva, también hay una mayor curva de aprendizaje para los desarrolladores.
+
+- Al trabajar con flujos de datos y eventos, especialmente en sistemas de transmisión continua (streaming), puede haber un aumento en el consumo de memoria, ya que se deben almacenar los datos que fluyen a través de los flujos.
+
+- En algunos casos, la programación reactiva puede considerarse una solución demasiado compleja para problemas simples.
+
+## Frameworks reactivos
+
+
+## Operadores
 
 ## Bibliografía
 https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
+https://www.reactivemanifesto.org/es
+https://emanuelpeg.blogspot.com/2021/09/el-patron-observador-en-la-programacion.html#:~:text=El%20patr%C3%B3n%20Observer%20es%20un,autom%C3%A1ticamente%20cuando%20cambia%20de%20estado.
+https://devexpert.io/programacion-reactiva/
+https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/
