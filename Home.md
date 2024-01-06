@@ -63,9 +63,34 @@ En la localización, cada vez que el usuario se mueve y el punto de localizació
 - En algunos casos, la programación reactiva puede considerarse una solución demasiado compleja para problemas simples.
 
 ## Frameworks reactivos
+### Framework de Scala ->> Akka
+Akka es un conjunto de herramientas y un entorno de ejecución para construir aplicaciones altamente concurrentes, distribuidas y tolerantes a fallos basadas en eventos en la JVM (Java Virtual Machine). Akka puede utilizarse tanto con Java como con Scala.
+Los actores son la unidad de ejecución en Akka. Esta plataforma pretende ser un sistema reactivo. Esto quiere decir que está diseñado para reaccionar a eventos y escalar ante distintas cargas.
 
+El modelo Actor es una abstracción que facilita la escritura de sistemas concurrentes, paralelos y distribuidos correctos.
+Un actor es la unidad fundamental del sistema y engloba un estado y un comportamiento.
+Cada actor tiene una dirección única en el sistema y es referenciable a través de ella. Además, la única manera que tienen los actores de comunicarse entre ellos es mediante mensajes.
+
+Akka también se conforma ahora mismo como el núcleo de procesamiento de numerosas aplicaciones Big Data basadas en Spark (Incluso fue el framework base de comunicaciones del propio Spark en sus orígenes).
 
 ## Operadores
+En programación reactiva, los operadores son funciones o construcciones que se utilizan para manipular y transformar secuencias de eventos o flujos de datos. Estos operadores permiten realizar diversas operaciones sobre los flujos de datos de manera declarativa, componiendo y transformando la información de manera eficiente y reactiva.
+Los operadores en programación reactiva se dividen comúnmente en dos categorías:
+
+Operadores de Transformación:
+
+Map: Transforma cada elemento del flujo de datos aplicando una función.
+Filter: Filtra los elementos del flujo según ciertos criterios.
+FlatMap: Transforma cada elemento en otro flujo de datos, y luego aplana esos flujos en uno solo.
+Scan: Acumula los resultados de aplicar una función a los elementos sucesivos del flujo.
+Operadores de Combinación:
+
+Merge: Combina varios flujos en uno solo, sin garantizar el orden de los elementos.
+Concatenate: Combina varios flujos en uno solo, manteniendo el orden de los elementos.
+Zip: Combina dos o más flujos emitiendo elementos combinados en pares.
+CombineLatest: Combina los elementos más recientes de varios flujos en función de una función definida.
+
+Cada lenguaje o plataforma puede tener sus propias implementaciones específicas de operadores reactivos.
 
 ## Bibliografía
 https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
@@ -73,3 +98,6 @@ https://www.reactivemanifesto.org/es
 https://emanuelpeg.blogspot.com/2021/09/el-patron-observador-en-la-programacion.html#:~:text=El%20patr%C3%B3n%20Observer%20es%20un,autom%C3%A1ticamente%20cuando%20cambia%20de%20estado.
 https://devexpert.io/programacion-reactiva/
 https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/
+https://developer.lightbend.com/guides/akka-quickstart-scala/
+https://decidesoluciones.es/programacion-reactivo-funcional-con-akka-y-scala-y-su-aplicacion-a-la-optimizacion-combinatoria/
+https://elblogpython.com/tecnologia/definicion-y-ejemplos-de-programacion-reactiva-en-python/
