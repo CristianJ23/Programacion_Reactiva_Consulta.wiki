@@ -77,25 +77,25 @@ Akka también se conforma ahora mismo como el núcleo de procesamiento de numero
 En programación reactiva, los operadores son funciones o construcciones que se utilizan para manipular y transformar secuencias de eventos o flujos de datos. Estos operadores permiten realizar diversas operaciones sobre los flujos de datos de manera declarativa, componiendo y transformando la información de manera eficiente y reactiva.
 Los operadores en programación reactiva se dividen comúnmente en dos categorías:
 
-Operadores de Transformación:
+### Operadores de Transformación:
 
-Map: Transforma cada elemento del flujo de datos aplicando una función.
+- Map: Transforma cada elemento del flujo de datos aplicando una función.
 
-Filter: Filtra los elementos del flujo según ciertos criterios.
+- Filter: Filtra los elementos del flujo según ciertos criterios.
 
-FlatMap: Transforma cada elemento en otro flujo de datos, y luego aplana esos flujos en uno solo.
+- FlatMap: Transforma cada elemento en otro flujo de datos, y luego aplana esos flujos en uno solo.
 
-Scan: Acumula los resultados de aplicar una función a los elementos sucesivos del flujo.
+- Scan: Acumula los resultados de aplicar una función a los elementos sucesivos del flujo.
 
-Operadores de Combinación:
+### Operadores de Combinación:
 
-Merge: Combina varios flujos en uno solo, sin garantizar el orden de los elementos.
+- Merge: Combina varios flujos en uno solo, sin garantizar el orden de los elementos.
 
-Concatenate: Combina varios flujos en uno solo, manteniendo el orden de los elementos.
+- Concatenate: Combina varios flujos en uno solo, manteniendo el orden de los elementos.
 
-Zip: Combina dos o más flujos emitiendo elementos combinados en pares.
+- Zip: Combina dos o más flujos emitiendo elementos combinados en pares.
 
-CombineLatest: Combina los elementos más recientes de varios flujos en función de una función definida.
+- CombineLatest: Combina los elementos más recientes de varios flujos en función de una función definida.
 
 Cada lenguaje o plataforma puede tener sus propias implementaciones específicas de operadores reactivos.
 
