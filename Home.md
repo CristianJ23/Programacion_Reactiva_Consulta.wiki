@@ -7,6 +7,38 @@ La forma de trabajar sería “estoy interesado en tus datos, cada vez que haya 
 
 Su concepción y evolución ha ido ligada a la publicación del manifiesto reactivo, que establecía las bases de los sistemas reactivos.
 
+## Conceptos importantes
+
+Observables:
+
+Definición: Un observable es una fuente de datos que puede emitir eventos a lo largo del tiempo. Estos eventos pueden representar cambios, actualizaciones o cualquier tipo de información que pueda ser observada.
+
+Características clave:
+
+-Puede emitir múltiples eventos a lo largo del tiempo.
+
+-Puede tener múltiples observadores suscritos para recibir notificaciones de eventos.
+
+Observadores:
+
+Definición: Un observador es alguien que está interesado en recibir notificaciones cuando ocurren eventos en un observable. Los observadores reaccionan a los eventos emitidos por el observable.
+
+Características clave:
+
+- Contiene funciones (callbacks) que se ejecutan cuando se reciben eventos del observable.
+
+- Puede haber varios observadores suscritos al mismo observable.
+
+Suscripciones:
+
+Definición: Una suscripción representa la conexión entre un observable y un observador. Cuando un observador se suscribe a un observable, establece una relación para recibir notificaciones de eventos emitidos por ese observable.
+
+Características clave:
+
+- Inicia la relación entre el observable y el observador.
+
+- Puede ser cancelada para detener la recepción de eventos.
+
 ## Manifiesto reactivo
 El Manifiesto Reactivo es una declaración que define los principios fundamentales de la programación reactiva. Fue creado por un grupo de expertos en desarrollo de software que se reunieron en 2013 en la Reaktor Developer Day en Finlandia. Este manifiesto proporciona una guía y un conjunto de valores que los desarrolladores pueden seguir al adoptar enfoques reactivos en el desarrollo de sistemas.
 
@@ -73,6 +105,11 @@ Cada actor tiene una dirección única en el sistema y es referenciable a travé
 
 Akka también se conforma ahora mismo como el núcleo de procesamiento de numerosas aplicaciones Big Data basadas en Spark (Incluso fue el framework base de comunicaciones del propio Spark en sus orígenes).
 
+### Framework de Scala ->> Play
+Play es un Framework de desarrollo web para Java y Scala. Ha sido desarrollado por Guillaume Bort como proyecto interno para su empresa Zenexity y luego liberado como Open Source.Play puede ser utilizado para construir sitios y aplicaciones web tanto en Java como en Scala comparten gran parte de la API ya que Scala puede importar y utilizar librerías de Java sin problemas.
+
+Esta construido sobre Pekko (Play 3) y Akka (Play 2), proporciona un consumo de recursos mínimo y predecible (CPU, memoria, subprocesos) para aplicaciones altamente escalables. Este framework cumple con el manifiesto reactivo lo que significa que en Play podemos programar servicios Asíncronos adicional a los típicos servicios síncronos.
+
 ## Operadores
 En programación reactiva, los operadores son funciones o construcciones que se utilizan para manipular y transformar secuencias de eventos o flujos de datos. Estos operadores permiten realizar diversas operaciones sobre los flujos de datos de manera declarativa, componiendo y transformando la información de manera eficiente y reactiva.
 Los operadores en programación reactiva se dividen comúnmente en dos categorías:
@@ -99,12 +136,24 @@ Los operadores en programación reactiva se dividen comúnmente en dos categorí
 
 Cada lenguaje o plataforma puede tener sus propias implementaciones específicas de operadores reactivos.
 
+## Ejemplos de programacion reactiva
+
+
 ## Bibliografía
 https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
+
 https://www.reactivemanifesto.org/es
+
 https://emanuelpeg.blogspot.com/2021/09/el-patron-observador-en-la-programacion.html#:~:text=El%20patr%C3%B3n%20Observer%20es%20un,autom%C3%A1ticamente%20cuando%20cambia%20de%20estado.
+
 https://devexpert.io/programacion-reactiva/
+
 https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/
+
 https://developer.lightbend.com/guides/akka-quickstart-scala/
+
 https://decidesoluciones.es/programacion-reactivo-funcional-con-akka-y-scala-y-su-aplicacion-a-la-optimizacion-combinatoria/
+
 https://elblogpython.com/tecnologia/definicion-y-ejemplos-de-programacion-reactiva-en-python/
+
+https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala
