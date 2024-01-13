@@ -138,6 +138,40 @@ Cada lenguaje o plataforma puede tener sus propias implementaciones específicas
 
 ## Ejemplos de programacion reactiva
 
+## Ejemplo en Scala usando la libreria akka-actor = 2.6.19
+
+```scala
+import akka.actor.{Actor, ActorSystem, Props}
+
+object SimpleActorExampleApp extends App {
+  class FirstActor extends Actor {
+    //El método receive especifica cómo el actor debe manejar los mensajes que recibe
+    def receive: Receive = {
+      case s: String => println("String: " + s)
+      case i: Int    => println("Number: " + i)
+    }
+  }
+
+  // Se crea una instancia de ActorSystem llamada "actor_1"
+  //El ActorSystem es el contenedor que gestiona y coordina los actores.
+  val system: ActorSystem = ActorSystem("actor_1")
+
+  // Se crea una instancia del actor FirstActor utilizando actorOf y Props.
+  //El segundo argumento de actorOf es el nombre del actor en el sistema
+  val actor = system.actorOf(Props(classOf[FirstActor]), "simpleActor")
+
+  // envio de mensajes a el actor creado
+  println("message 1")
+  actor ! "hi there"
+  println("message 2")
+  actor ! 42
+  println("message 3")
+
+
+  // cierra el sistema de actores para liberar recursos
+  system.terminate()
+}
+```
 
 ## Bibliografía
 https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
