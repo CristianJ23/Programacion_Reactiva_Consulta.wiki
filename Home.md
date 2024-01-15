@@ -173,6 +173,40 @@ object SimpleActorExampleApp extends App {
 }
 ```
 
+## Ejemplo en Python usando la libreria Rx = 3.2.0
+
+```python
+import time
+from rx import from_, of, operators as ops
+
+frutas = ["pera", "manzana", "naranja"]
+
+# Crea un observable a partir de la lista de frutas(from_(frutas))
+frutasObs = from_(frutas).pipe(
+    # of(item) se utiliza aquí para introducir un nuevo nivel de observabilidad
+    # Para cada fruta en el observable, crea un nuevo observable que emite la fruta después de un retraso
+    # of(item) se utiliza aquí para introducir un nuevo nivel de observabilidad
+    ops.flat_map(lambda item: of(item).pipe(ops.delay(1)))
+)
+
+print("Voy a comprar frutas")
+
+# Función que se llama cada vez que el observable emite una fruta
+def imprimir(fruta):
+    print(f"Me llegó una {fruta}")
+
+# Suscríbete al observable. imprimir se llama cada vez que se emite una fruta.
+#se suscribe al observable incluso sin crear un observador
+frutasObs.subscribe(on_next=imprimir, on_completed=lambda: print("Ya realicé el pedido"))
+
+#se imprime siguiendo la sincronia del codigo comprobando que los observables funcionan de forma asincrona
+print("comprobar asincronia")
+
+# Espera a que se emitan todas las frutas antes de cerrar el programa
+time.sleep(len(frutas) + 1)
+```
+
+
 ## Bibliografía
 https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
 
