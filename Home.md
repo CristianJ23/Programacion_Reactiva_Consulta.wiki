@@ -9,6 +9,8 @@ Su concepción y evolución ha ido ligada a la publicación del manifiesto react
 
 ## Conceptos importantes
 
+![Screenshot 2024-02-03 170748](https://github.com/CristianJ23/Programacion_Reactiva_Consulta/assets/116311718/0e7f641d-afd4-422b-b3b2-16a1ea08e0ab)
+
 Observables:
 
 Definición: Un observable es una fuente de datos que puede emitir eventos a lo largo del tiempo. Estos eventos pueden representar cambios, actualizaciones o cualquier tipo de información que pueda ser observada.
@@ -40,6 +42,9 @@ Características clave:
 - Puede ser cancelada para detener la recepción de eventos.
 
 ## Manifiesto reactivo
+
+![Screenshot (315)](https://github.com/CristianJ23/Programacion_Reactiva_Consulta/assets/116311718/aa31b565-151b-45c8-b4ea-5042ff21f9c7)
+
 El Manifiesto Reactivo es una declaración que define los principios fundamentales de la programación reactiva. Fue creado por un grupo de expertos en desarrollo de software que se reunieron en 2013 en la Reaktor Developer Day en Finlandia. Este manifiesto proporciona una guía y un conjunto de valores que los desarrolladores pueden seguir al adoptar enfoques reactivos en el desarrollo de sistemas.
 
 Los sistemas construidos como sistemas reactivos son más flexibles, débilmente acoplados y escalables. Esto los hace más fáciles de desarrollar y susceptibles de cambio. Son mucho más tolerantes con el fracaso y, cuando este ocurre, lo afrontan con elegancia en lugar de desastre.
